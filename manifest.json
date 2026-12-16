@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "UserStyles.world Total Installs",
+  "version": "1.0",
+  "description": "Shows a user's total install count on their userstyles.world profile.",
+  "content_scripts": [
+    {
+      "matches": ["https://userstyles.world/user/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
